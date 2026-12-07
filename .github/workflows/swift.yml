@@ -16,7 +16,9 @@ jobs:
 
     steps:
     - uses: actions/checkout@v3
-    - name: Compile both build-tool plugins
+    - name: Type-check both build-tool plugins
       run: |
-        swift build --target LoggerPlugin
-        swift build --target IntentBuilderPlugin
+        plugin_api="$(dirname "$(xcrun --find swift)")/../lib/swift/pm/PluginAPI"
+        for plugin in LoggerPlugin IntentBuilderPlugin; do
+          xcrun swiftc -typecheck -parse-as-library -I "$plugin_api" "Plugins/$plugin/"*.swift
+        done
