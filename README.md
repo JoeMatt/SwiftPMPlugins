@@ -1,5 +1,8 @@
 # SwiftPMPlugins
 
+[![Swift CI](https://github.com/JoeMatt/SwiftPMPlugins/workflows/Swift/badge.svg)](https://github.com/JoeMatt/SwiftPMPlugins/blob/master/.github/workflows/swift.yml)
+[![License](https://img.shields.io/github/license/JoeMatt/SwiftPMPlugins)](LICENSE)
+
 _Helper plugins for Swift PM. os.log and intents_
 
 [![Swift](https://github.com/JoeMatt/SwiftPMPlugins/actions/workflows/swift.yml/badge.svg)](https://github.com/JoeMatt/SwiftPMPlugins/actions/workflows/swift.yml)
